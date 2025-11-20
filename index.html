@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Balochistan | Tourism</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'watery-blue': '#4A90A4',
+                        'sand': '#D4B08C',
+                        'cultural': '#8B5A3A',
+                        'desert-gold': '#C19A6B',
+                        'mountain-blue': '#5D8AA8',
+                        'sunset-orange': '#D87C5B',
+                        'ocean-teal': '#4A7C8C',
+                        'earth-brown': '#8B4513',
+                        'desert-tan': '#E2C68D',
+                        'sky-blue': '#87CEEB',
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-video {
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+        
+        .location-card {
+            transition: all 0.5s ease;
+            transform: translateZ(0);
+            backface-visibility: hidden;
+        }
+        
+        .location-card:hover {
+            transform: scale(1.03);
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+        
+        .parallax {
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .text-shadow {
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(74, 144, 164, 0.8), rgba(139, 90, 58, 0.8));
+        }
+    </style>
+</head>
+<body class="bg-amber-50 font-sans">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 py-4 glass-card">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="text-watery-blue text-2xl font-bold font-serif">DISCOVER<span class="text-sand">BALOCHISTAN</span></div>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-cultural font-medium hover:text-watery-blue transition">Home</a>
+                <a href="destinations.html" class="text-cultural font-medium hover:text-watery-blue transition">Destinations</a>
+                <a href="culture.html" class="text-cultural font-medium hover:text-watery-blue transition">Culture</a>
+                <a href="#" class="text-cultural font-medium hover:text-watery-blue transition">Experiences</a>
+                <a href="contact.html" class="text-cultural font-medium hover:text-watery-blue transition">Contact</a>
+            </div>
+            <button onclick="window.location.href='book.html'"
+        class="bg-cultural text-white px-6 py-2 rounded-full hover:bg-watery-blue transition">
+  Book Now
+</button>
+
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center">
+        <div class="absolute inset-0 hero-gradient z-0">
+            <video autoplay muted loop class="hero-video">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-desert-landscape-1217-large.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="container mx-auto px-4 relative z-10 text-center text-white">
+            <h1 class="text-5xl md:text-7xl font-bold font-serif mb-6 text-shadow">DISCOVER BALOCHISTAN</h1>
+            <p class="text-xl md:text-2xl max-w-3xl mx-auto mb-10 text-shadow">Where ancient cultures meet breathtaking landscapes</p>
+            <div class="flex justify-center space-x-4">
+                <button onclick="window.location.href='destinations.html'"
+                class="bg-cultural text-white px-6 py-2 rounded-full hover:bg-watery-blue transition">
+          Explore your Destinations
+        </button> 
+                <button onclick="window.location.href='book.html'"
+                class="bg-cultural text-white px-6 py-2 rounded-full hover:bg-watery-blue transition">
+          Plan your trip
+        </button>
+        
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 bg-amber-50">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-serif font-bold text-cultural mb-6">The Land of Ancient Wonders</h2>
+                    <p class="text-lg text-gray-700 mb-6">
+                        Balochistan, Pakistan's largest province, is a land of diverse landscapes, rich culture, and ancient history. 
+                        From the serene shores of Gwadar to the majestic mountains of Ziarat, this region offers an unparalleled 
+                        journey through time and nature.
+                    </p>
+                    <p class="text-lg text-gray-700 mb-8">
+                        Home to the ancient Mehrgarh civilization, Balochistan is a treasure trove of archaeological wonders, 
+                        pristine beaches, snow-capped mountains, and vibrant cultural traditions that have remained unchanged for centuries.
+                    </p>
+                    <div class="flex space-x-4">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-watery-blue">134K</div>
+                            <div class="text-cultural">Annual Visitors</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-watery-blue">78</div>
+                            <div class="text-cultural">Cultural Sites</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-watery-blue">12</div>
+                            <div class="text-cultural">National Parks</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="rounded-xl overflow-hidden shadow-xl">
+                        <img src="landscap.jpg" alt="Balochistan Landscape" class="w-full h-full object-cover">
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-xl mt-8">
+                        <img src="bal cul heritage.jpg" alt="Cultural Heritage" class="w-full h-full object-cover">
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-xl">
+                        <img src="l2.jpg" alt="Mountain View" class="w-full h-full object-cover">
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-xl mt-8">
+                        <img src="l3.jpg" alt="Desert Landscape" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Destinations -->
+<section class="py-20 bg-gradient-to-b from-sky-blue to-amber-50">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-serif font-bold text-cultural mb-4">Featured Destinations</h2>
+            <p class="text-lg text-gray-700 max-w-2xl mx-auto">Experience the breathtaking beauty of Balochistan's most iconic locations</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- Ziarat Card -->
+            <a href="ziarat.html" class="location-card rounded-2xl overflow-hidden shadow-xl block">
+                <div class="relative">
+                    <img src="ziarat2.jpg" class="w-full h-80 object-cover" alt="Ziarat">
+                    <div class="absolute inset-0 bg-gradient-to-t from-cultural to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-6 text-white">
+                        <h3 class="text-2xl font-bold font-serif">Ziarat</h3>
+                        <p class="text-sand">Valley of the Saints</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6">
+                    <p class="text-gray-700 mb-4">Famous for ancient juniper forests and the historic Ziarat Residency.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-watery-blue font-medium">Mountain Retreat</span>
+                        <i class="fas fa-arrow-right text-cultural hover:text-watery-blue"></i>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Hanna Lake Card -->
+            <a href="hanna.html" class="location-card rounded-2xl overflow-hidden shadow-xl block">
+                <div class="relative">
+                    <img src="lake.jpg" class="w-full h-80 object-cover" alt="Hanna Lake">
+                    <div class="absolute inset-0 bg-gradient-to-t from-cultural to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-6 text-white">
+                        <h3 class="text-2xl font-bold font-serif">Hanna Lake</h3>
+                        <p class="text-sand">Jewel of Quetta</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6">
+                    <p class="text-gray-700 mb-4">A beautiful lake surrounded by mountains, perfect for boating and photography.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-watery-blue font-medium">Natural Beauty</span>
+                        <i class="fas fa-arrow-right text-cultural hover:text-watery-blue"></i>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Gwadar Card -->
+            <a href="gwadar.html" class="location-card rounded-2xl overflow-hidden shadow-xl block">
+                <div class="relative">
+                    <img src="gawadar.jpg" class="w-full h-80 object-cover" alt="Gwadar">
+                    <div class="absolute inset-0 bg-gradient-to-t from-cultural to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-6 text-white">
+                        <h3 class="text-2xl font-bold font-serif">Gwadar</h3>
+                        <p class="text-sand">Gateway to the Arabian Sea</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6">
+                    <p class="text-gray-700 mb-4">A coastal paradise known for pristine beaches and scenic ocean views.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-watery-blue font-medium">Coastal Paradise</span>
+                        <i class="fas fa-arrow-right text-cultural hover:text-watery-blue"></i>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- Cultural Heritage -->
+    <section class="py-20 bg-amber-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-bold text-cultural mb-4">Rich Cultural Heritage</h2>
+                <p class="text-lg text-gray-700 max-w-2xl mx-auto">Experience the vibrant traditions and ancient customs of Baloch people</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="rounded-xl overflow-hidden shadow-xl">
+                        <img src="art.jpg" alt="Cultural Art" class="w-full h-full object-cover">
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-xl mt-8">
+                        <img src="art3.jpg">
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-xl">
+                        <img src="aet2.jpg">
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-xl mt-8">
+                        <img src="craft.jpg">
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-3xl font-serif font-bold text-cultural mb-6">Traditions That Define Us</h3>
+                    <p class="text-lg text-gray-700 mb-6">
+                        The Baloch people have preserved their rich cultural heritage through centuries. Their traditional music, 
+                        dance forms like 'Wattoo', intricate handicrafts, and vibrant festivals reflect a deep connection to their land and history.
+                    </p>
+                    <p class="text-lg text-gray-700 mb-8">
+                        The province is also home to ancient archaeological sites like Mehrgarh, one of the world's earliest 
+                        farming settlements, and the mysterious rock formations of Hingol National Park.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-sand p-4 rounded-lg">
+                            <h4 class="font-bold text-cultural mb-2">Traditional Crafts</h4>
+                            <p class="text-sm text-gray-800">Embroidery, pottery, and jewelry making</p>
+                        </div>
+                        <div class="bg-watery-blue p-4 rounded-lg text-white">
+                            <h4 class="font-bold mb-2">Festivals</h4>
+                            <p class="text-sm">Sibi Mela, Shandur Polo Festival</p>
+                        </div>
+                        <div class="bg-cultural p-4 rounded-lg text-white">
+                            <h4 class="font-bold mb-2">Cuisine</h4>
+                            <p class="text-sm">Kabuli pulao, sajji, and fresh seafood</p>
+                        </div>
+                        <div class="bg-desert-gold p-4 rounded-lg">
+                            <h4 class="font-bold text-cultural mb-2">Languages</h4>
+                            <p class="text-sm">Balochi, Pashto, and Brahui</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Adventure Activities -->
+    <section class="py-20 bg-gradient-to-b from-amber-50 to-sky-blue">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-bold text-cultural mb-4">Adventure Awaits</h2>
+                <p class="text-lg text-gray-700 max-w-2xl mx-auto">Experience thrilling activities in Balochistan's diverse landscapes</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-2xl text-center">
+                    <div class="text-watery-blue text-5xl mb-6">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-cultural mb-4">Trekking & Hiking</h3>
+                    <p class="text-gray-700 mb-6">Explore the pristine mountains of Ziarat and the challenging peaks of the Hindu Kush range.</p>
+                    <button class="text-cultural font-medium hover:text-watery-blue">Learn More <i class="fas fa-arrow-right ml-2"></i></button>
+                </div>
+                
+                <div class="glass-card p-8 rounded-2xl text-center">
+                    <div class="text-watery-blue text-5xl mb-6">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-cultural mb-4">Water Sports</h3>
+                    <p class="text-gray-700 mb-6">Enjoy swimming, snorkeling, and diving in the pristine waters of Gwadar's beaches.</p>
+                    <button class="text-cultural font-medium hover:text-watery-blue">Learn More <i class="fas fa-arrow-right ml-2"></i></button>
+                </div>
+                
+                <div class="glass-card p-8 rounded-2xl text-center">
+                    <div class="text-watery-blue text-5xl mb-6">
+                        <i class="fas fa-hiking"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-cultural mb-4">Desert Safaris</h3>
+                    <p class="text-gray-700 mb-6">Experience the vast Chagai Desert and Kharan Desert on camelback or 4x4 adventures.</p>
+                    <button class="text-cultural font-medium hover:text-watery-blue">Learn More <i class="fas fa-arrow-right ml-2"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-amber-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-bold text-cultural mb-4">Traveler Experiences</h2>
+                <p class="text-lg text-gray-700 max-w-2xl mx-auto">Hear from those who have explored the wonders of Balochistan</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-2xl">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                            <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Traveler" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-cultural">Sarah Johnson</h4>
+                            <p class="text-watery-blue">Adventure Traveler</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"Ziarat's juniper forests are like stepping into a living museum. The tranquility and ancient beauty are unmatched anywhere in the world."</p>
+                    <div class="flex text-amber-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <div class="glass-card p-8 rounded-2xl">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                            <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Traveler" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-cultural">Ahmed Khan</h4>
+                            <p class="text-watery-blue">Cultural Explorer</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"The cultural richness of Balochistan is astounding. From the warm hospitality to the vibrant traditions, it's a journey through time."</p>
+                    <div class="flex text-amber-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <div class="glass-card p-8 rounded-2xl">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Traveler" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-cultural">Fatima Ali</h4>
+                            <p class="text-watery-blue">Nature Photographer</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"The landscapes of Balochistan offer endless photographic opportunities. From desert dunes to alpine meadows, it's a paradise for nature photographers."</p>
+                    <div class="flex text-amber-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-20 parallax" style="background-image: url('https://images.unsplash.com/photo-1506260408121-e353d10b87c7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80');">
+        <div class="absolute inset-0 bg-cultural bg-opacity-80"></div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-3xl mx-auto text-center text-white">
+                <h2 class="text-4xl font-serif font-bold mb-6">Plan Your Journey</h2>
+                <p class="text-xl mb-8">Subscribe to our newsletter for travel tips, exclusive offers, and destination guides</p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <input type="email" placeholder="Your email address" class="flex-grow px-6 py-4 rounded-full text-gray-800">
+                    <button class="bg-watery-blue text-white px-8 py-4 rounded-full font-medium hover:bg-sand hover:text-cultural transition">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-cultural text-white pt-20 pb-10">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <h3 class="text-2xl font-serif font-bold mb-6 text-sand">DISCOVERBALOCHISTAN</h3>
+                    <p class="mb-6">Showcasing the natural beauty, rich culture, and unique experiences of Pakistan's largest province.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-white hover:text-sand"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white hover:text-sand"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white hover:text-sand"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white hover:text-sand"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-sand">Destinations</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="hover:text-sand transition">Ziarat</a></li>
+                        <li><a href="#" class="hover:text-sand transition">Hanna Lake</a></li>
+                        <li><a href="#" class="hover:text-sand transition">Gwadar</a></li>
+                        <li><a href="#" class="hover:text-sand transition">Quetta</a></li>
+                        <li><a href="#" class="hover:text-sand transition">Hingol National Park</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-sand">Experiences</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="hover:text-sand transition">Trekking</a></li>
+                        <li><a href="#" class="hover:text-sand transition">Cultural Tours</a></li>
+                        <li><a href="#" class="hover:text-sand transition">Beach Activities</a></li>
+                        <li><a href="#" class="hover:text-sand transition">Desert Safaris</a></li>
+                        <li><a href="#" class="hover:text-sand transition">Culinary Tours</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-sand">Contact Us</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3"></i>
+                            <span>Secretariat Building, Quetta, Balochistan, Pakistan</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3"></i>
+                            <span>+92 81 2345678</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3"></i>
+                            <span>info@discoverbalochistan.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-amber-800 text-center text-amber-200">
+                <p>&copy; 2025 Discover Balochistan. All rights reserved. Designed with <i class="fas fa-heart text-sand"></i> for travelers.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

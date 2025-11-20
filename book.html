@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Book Now – Discover Balochistan</title>
+</head>
+
+<body class="bg-gradient-to-b from-[#E6D5B8] via-[#B7E3F5] to-[#F4E4C1] text-[#2B3A42] font-sans tracking-wide">
+
+  <!-- Navbar -->
+  <nav class="w-full bg-[#F4E4C1]/70 backdrop-blur-xl border-b border-[#C9A87C] p-5 flex justify-between items-center shadow-md">
+    <h1 class="text-3xl font-bold uppercase tracking-wide">Discover Balochistan</h1>
+  
+    <ul class="flex gap-10 text-lg font-medium">
+      <li>
+        <a href="index.html" class="hover:text-[#005F73] transition">Home</a>
+      </li>
+  
+      <li>
+        <a href="destinations.html" class="hover:text-[#005F73] transition">Destinations</a>
+      </li>
+  
+      <li>
+        <a href="culture.html" class="hover:text-[#005F73] transition">Culture</a>
+      </li>
+  
+      <li>
+        <a href="book.html" class="hover:text-[#005F73] transition">Book Now</a>
+      </li>
+    </ul>
+  </nav>
+  
+  <!-- Header -->
+  <header class="text-center py-16">
+    <h2 class="text-5xl font-serif font-bold text-[#2B3A42]">Book Your Trip</h2>
+    <p class="text-lg text-[#374B50] mt-4 max-w-2xl mx-auto">
+      Plan your unforgettable journey across Balochistan's turquoise waters, golden sand valleys, and cultural heritage.
+    </p>
+  </header>
+
+  <!-- Booking Form Section -->
+  <section class="max-w-4xl mx-auto bg-white/80 backdrop-blur-xl shadow-xl border border-[#C9A87C] rounded-3xl p-10 mb-20">
+
+    <h3 class="text-3xl font-bold mb-10 text-center text-[#005F73]">Trip Reservation Form</h3>
+
+    <form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <!-- Name -->
+      <div class="flex flex-col">
+        <label class="font-medium mb-1">Full Name</label>
+        <input type="text" class="p-3 rounded-xl border border-[#C9A87C] focus:outline-none focus:ring-2 focus:ring-[#0A9396]" placeholder="Enter your name" required>
+      </div>
+
+      <!-- Email -->
+      <div class="flex flex-col">
+        <label class="font-medium mb-1">Email Address</label>
+        <input type="email" class="p-3 rounded-xl border border-[#C9A87C] focus:outline-none focus:ring-2 focus:ring-[#0A9396]" placeholder="email@example.com" required>
+      </div>
+
+      <!-- Phone -->
+      <div class="flex flex-col">
+        <label class="font-medium mb-1">Phone Number</label>
+        <input type="text" class="p-3 rounded-xl border border-[#C9A87C] focus:outline-none focus:ring-2 focus:ring-[#0A9396]" placeholder="03XX-XXXXXXX" required>
+      </div>
+
+      <!-- Destination -->
+      <div class="flex flex-col">
+        <label class="font-medium mb-1">Select Destination</label>
+        <select class="p-3 rounded-xl border border-[#C9A87C] focus:outline-none focus:ring-2 focus:ring-[#0A9396]" required>
+          <option value="" disabled selected>Choose a destination</option>
+          <option value="Ziarat">Ziarat</option>
+          <option value="Hanna Lake">Hanna Lake</option>
+          <option value="Gwadar">Gwadar</option>
+        </select>
+      </div>
+
+      <!-- Date -->
+      <div class="flex flex-col">
+        <label class="font-medium mb-1">Travel Date</label>
+        <input type="date" class="p-3 rounded-xl border border-[#C9A87C] focus:outline-none focus:ring-2 focus:ring-[#0A9396]" required>
+      </div>
+
+      <!-- Travellers -->
+      <div class="flex flex-col">
+        <label class="font-medium mb-1">Number of Travellers</label>
+        <input type="number" min="1" class="p-3 rounded-xl border border-[#C9A87C] focus:outline-none focus:ring-2 focus:ring-[#0A9396]" required>
+      </div>
+
+      <!-- Message -->
+      <div class="md:col-span-2 flex flex-col">
+        <label class="font-medium mb-1">Additional Message</label>
+        <textarea class="p-3 rounded-xl border border-[#C9A87C] min-h-[120px] focus:outline-none focus:ring-2 focus:ring-[#0A9396]" placeholder="Any special requests or notes..."></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <div class="md:col-span-2 text-center mt-8">
+        <button class="px-10 py-4 bg-[#0A9396] text-white text-xl font-semibold rounded-full hover:bg-[#0a8b8e] transition shadow-lg">
+          Confirm Booking
+        </button>
+      </div>
+
+    </form>
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-[#374B50] font-medium">
+    © 2025 Discover Balochistan – All Rights Reserved
+  </footer>
+
+</body>
+</html>
